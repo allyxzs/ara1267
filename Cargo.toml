@@ -1,0 +1,18 @@
+[package]
+name = "ara1267"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1267 Team Dashboard - local team goals dashboard, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1267"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1267"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
