@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400">
+<rect width="880" height="400" fill="#171204"/>
+<text x="40" y="48" font-family="sans-serif" font-size="26" fill="#f1f5f9">ARA 1267 — goal attainment by team</text>
+<text x="40" y="110" font-family="sans-serif" font-size="18" fill="#cbd5e1">Alpha</text>
+<rect x="220" y="88" width="475" height="30" rx="15" fill="#facc15"/>
+<text x="707" y="110" font-family="sans-serif" font-size="18" fill="#f1f5f9">95.0%</text>
+<text x="40" y="182" font-family="sans-serif" font-size="18" fill="#cbd5e1">Bravo</text>
+<rect x="220" y="160" width="350" height="30" rx="15" fill="#facc15"/>
+<text x="582" y="182" font-family="sans-serif" font-size="18" fill="#f1f5f9">70.0%</text>
+<text x="40" y="254" font-family="sans-serif" font-size="18" fill="#cbd5e1">Charlie</text>
+<rect x="220" y="232" width="500" height="30" rx="15" fill="#facc15"/>
+<text x="732" y="254" font-family="sans-serif" font-size="18" fill="#f1f5f9">108.0%</text>
+<text x="40" y="326" font-family="sans-serif" font-size="18" fill="#cbd5e1">Delta</text>
+<rect x="220" y="304" width="200" height="30" rx="15" fill="#facc15"/>
+<text x="432" y="326" font-family="sans-serif" font-size="18" fill="#f1f5f9">40.0%</text>
+</svg>
