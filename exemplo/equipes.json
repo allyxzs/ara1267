@@ -1,0 +1,28 @@
+{
+  "teams": [
+    {
+      "name": "Alpha",
+      "members": 12,
+      "goal": 120,
+      "done": 114
+    },
+    {
+      "name": "Bravo",
+      "members": 9,
+      "goal": 90,
+      "done": 63
+    },
+    {
+      "name": "Charlie",
+      "members": 15,
+      "goal": 150,
+      "done": 162
+    },
+    {
+      "name": "Delta",
+      "members": 7,
+      "goal": 70,
+      "done": 28
+    }
+  ]
+}
